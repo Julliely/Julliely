@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Julliely">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7F5AF0&center=true&vCenter=true&width=560&lines=Desenvolvedora+Full+Stack;React+%C2%B7+Next.js+%C2%B7+TypeScript;Node.js+%C2%B7+Java+%C2%B7+PostgreSQL;Interfaces+bonitas%2C+acess%C3%ADveis+e+responsivas;Qualidade+e+automa%C3%A7%C3%A3o+de+testes;Estudante+de+Engenharia+de+Software" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7F5AF0&center=true&vCenter=true&width=560&lines=Desenvolvedora+Full+Stack;React+%C2%B7+Next.js+%C2%B7+TypeScript;Node.js+%C2%B7+Java+%C2%B7+PostgreSQL;Qualidade+e+automa%C3%A7%C3%A3o+de+testes;Estudante+de+Engenharia+de+Software" alt="Typing SVG">
   </a>
 </p>
 
